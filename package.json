@@ -1,0 +1,36 @@
+{
+  "name": "@nick7924510743/mcp-weather",
+  "version": "1.0.0",
+  "description": "MCP server for querying real-time weather information using Amap API",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-weather": "dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "weather",
+    "amap",
+    "model-context-protocol"
+  ],
+  "author": "nick7924510743",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
