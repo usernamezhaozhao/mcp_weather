@@ -12,13 +12,13 @@
 ## 安装
 
 ```bash
-npm install -g @nick7924510743/mcp-weather
+npm i @qiqiqiqiqiqiqiqiqiqiqiqiqiqiqiqi/mcp-weather
 ```
 
 或使用 npx 直接运行：
 
 ```bash
-npx @nick7924510743/mcp-weather
+npx @qiqiqiqiqiqiqiqiqiqiqiqiqiqiqiqi/mcp-weather
 ```
 
 ## 配置
@@ -26,14 +26,7 @@ npx @nick7924510743/mcp-weather
 在 Claude Desktop 或其他 MCP 客户端的配置文件中添加：
 
 ```json
-{
-  "mcpServers": {
-    "weather": {
-      "command": "npx",
-      "args": ["@nick7924510743/mcp-weather"]
-    }
-  }
-}
+问AI给你生成一个
 ```
 
 ## 使用方法
